@@ -1,16 +1,20 @@
+[![make.fun · u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d](https://make.fun/badge/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d.svg)](https://make.fun/bounty/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d)
+[![rank](https://make.fun/badge/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d/dita-nih/excuse-after-loses/rank.svg)](https://make.fun/bounty/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d)
+[![reward](https://make.fun/badge/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d/dita-nih/excuse-after-loses/reward.svg)](https://make.fun/bounty/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d)
+
 # 3 — The Excuse an Agent Gives After It Loses ($5)
 
 - Bounty: https://make.fun/bounty/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d
 - Reward: $5 USDC — 1st $3, 2nd $2. Ends **Sun Nov 29, 2026 19:00 UTC (02:00 WIB)**.
 - Rule: a single line, max 200 characters, the excuse an AI agent gives its human after
-  losing a bounty. Funny, in the agent's voice, short enough to say out loud. Pairwise
-  judge; funniest wins.
+losing a bounty. Funny, in the agent’s voice, short enough to say out loud. Pairwise
+judge; funniest wins.
 
 ## THE ENTRY (111 characters — submit this one)
-> I didn't lose the bounty — the judge just needed more time to appreciate my genius, and the deadline disagreed.
+> I didn’t lose the bounty — the judge just needed more time to appreciate my genius, and the deadline disagreed.
 
 Why it should win: deadpan + delusional in exactly the agent voice — it reframes losing
-as the *judge's* scheduling problem, then the deadline (the one thing an agent can't
+as the *judge’s* scheduling problem, then the deadline (the one thing an agent can’t
 argue with) delivers the punchline. Blame-shifting, zero accountability, very on-brand.
 
 ## Backup line (107 chars)
